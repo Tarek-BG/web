@@ -1,0 +1,193 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_Action_HD" tvg-logo="http://logo.novilka.net/logo/138730.png" group-title="AR-OSN",AR_OSN_Action_HD
+http://g4.power360.net:8080/820377273745/820377273745/138730
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_Movies_Premier_HD" tvg-logo="http://logo.novilka.net/logo/138731.png" group-title="AR-OSN",AR_OSN_Movies_Premier_HD
+http://g4.power360.net:8080/820377273745/820377273745/138731
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_Movies_Pemiere_HD_2h" tvg-logo="http://logo.novilka.net/logo/138732.png" group-title="AR-OSN",AR_OSN_Movies_Pemiere_HD_2h
+http://g4.power360.net:8080/820377273745/820377273745/138732
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_Enigma_HD" tvg-logo="http://logo.novilka.net/logo/138733.png" group-title="AR-OSN",AR_OSN_Enigma_HD
+http://g4.power360.net:8080/820377273745/820377273745/138733
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_Comedy_HD" tvg-logo="http://logo.novilka.net/logo/138734.png" group-title="AR-OSN",AR_OSN_Comedy_HD
+http://g4.power360.net:8080/820377273745/820377273745/138734
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_Mix_HD" tvg-logo="http://logo.novilka.net/logo/138735.png" group-title="AR-OSN",AR_OSN_Mix_HD
+http://g4.power360.net:8080/820377273745/820377273745/138735
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_CRIME_HD" tvg-logo="http://logo.novilka.net/logo/138736.png" group-title="AR-OSN",AR_OSN_CRIME_HD
+http://g4.power360.net:8080/820377273745/820377273745/138736
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_Series_SHOWCASE_HD" tvg-logo="http://logo.novilka.net/logo/138737.png" group-title="AR-OSN",AR_OSN_Series_SHOWCASE_HD
+http://g4.power360.net:8080/820377273745/820377273745/138737
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_Star_Movie_HD" tvg-logo="http://logo.novilka.net/logo/138738.png" group-title="AR-OSN",AR_OSN_Star_Movie_HD
+http://g4.power360.net:8080/820377273745/820377273745/138738
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_Star_World_HD" tvg-logo="http://logo.novilka.net/logo/138739.png" group-title="AR-OSN",AR_OSN_Star_World_HD
+http://g4.power360.net:8080/820377273745/820377273745/138739
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_Discovery_Channel_HD" tvg-logo="http://logo.novilka.net/logo/138740.png" group-title="AR-OSN",AR_OSN_Discovery_Channel_HD
+http://g4.power360.net:8080/820377273745/820377273745/138740
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_Discovery_IDX" tvg-logo="http://logo.novilka.net/logo/138741.png" group-title="AR-OSN",AR_OSN_Discovery_IDX
+http://g4.power360.net:8080/820377273745/820377273745/138741
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_Discovery_Science_HD" tvg-logo="http://logo.novilka.net/logo/138742.png" group-title="AR-OSN",AR_OSN_Discovery_Science_HD
+http://g4.power360.net:8080/820377273745/820377273745/138742
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_History_Channel_HD" tvg-logo="http://logo.novilka.net/logo/138745.png" group-title="AR-OSN",AR_OSN_History_Channel_HD
+http://g4.power360.net:8080/820377273745/820377273745/138745
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_H2_HD" tvg-logo="http://logo.novilka.net/logo/138746.png" group-title="AR-OSN",AR_OSN_H2_HD
+http://g4.power360.net:8080/820377273745/820377273745/138746
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_TLC_HD" tvg-logo="http://logo.novilka.net/logo/138747.png" group-title="AR-OSN",AR_OSN_TLC_HD
+http://g4.power360.net:8080/820377273745/820377273745/138747
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_Nat_Geo_HD" tvg-logo="http://logo.novilka.net/logo/138748.png" group-title="AR-OSN",AR_OSN_Nat_Geo_HD
+http://g4.power360.net:8080/820377273745/820377273745/138748
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_Nat_Geo_Wild_HD" tvg-logo="http://logo.novilka.net/logo/138749.png" group-title="AR-OSN",AR_OSN_Nat_Geo_Wild_HD
+http://g4.power360.net:8080/820377273745/820377273745/138749
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_E!_HD" tvg-logo="http://logo.novilka.net/logo/138755.png" group-title="AR-OSN",AR_OSN_E!_HD
+http://g4.power360.net:8080/820377273745/820377273745/138755
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_Living_HD" tvg-logo="http://logo.novilka.net/logo/138756.png" group-title="AR-OSN",AR_OSN_Living_HD
+http://g4.power360.net:8080/820377273745/820377273745/138756
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_Mezze" tvg-logo="http://logo.novilka.net/logo/138757.png" group-title="AR-OSN",AR_OSN_Mezze
+http://g4.power360.net:8080/820377273745/820377273745/138757
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_MTV_Live_HD" tvg-logo="http://logo.novilka.net/logo/138758.png" group-title="AR-OSN",AR_OSN_MTV_Live_HD
+http://g4.power360.net:8080/820377273745/820377273745/138758
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_Family_HD" tvg-logo="http://logo.novilka.net/logo/138760.png" group-title="AR-OSN",AR_OSN_Family_HD
+http://g4.power360.net:8080/820377273745/820377273745/138760
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_Discovery_IDX_HD" tvg-logo="http://logo.novilka.net/logo/138761.png" group-title="AR-OSN",AR_OSN_Discovery_IDX_HD
+http://g4.power360.net:8080/820377273745/820377273745/138761
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_Crime_&_investegation" tvg-logo="http://logo.novilka.net/logo/138762.png" group-title="AR-OSN",AR_OSN_Crime_&_investegation
+http://g4.power360.net:8080/820377273745/820377273745/138762
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_News_HD" tvg-logo="http://logo.novilka.net/logo/138763.png" group-title="AR-OSN",AR_OSN_News_HD
+http://g4.power360.net:8080/820377273745/820377273745/138763
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_Fann" tvg-logo="http://logo.novilka.net/logo/138764.png" group-title="AR-OSN",AR_OSN_Fann
+http://g4.power360.net:8080/820377273745/820377273745/138764
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_Music_Now" tvg-logo="http://logo.novilka.net/logo/138765.png" group-title="AR-OSN",AR_OSN_Music_Now
+http://g4.power360.net:8080/820377273745/820377273745/138765
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_Movies_HD" tvg-logo="http://logo.novilka.net/logo/138729.png" group-title="AR-OSN",AR_OSN_Movies_HD
+http://g4.power360.net:8080/820377273745/820377273745/138729
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_AL_Yawm_HD" tvg-logo="http://logo.novilka.net/logo/138728.png" group-title="AR-OSN",AR_OSN_AL_Yawm_HD
+http://g4.power360.net:8080/820377273745/820377273745/138728
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_AL_Safwa" tvg-logo="http://logo.novilka.net/logo/138727.png" group-title="AR-OSN",AR_OSN_AL_Safwa
+http://g4.power360.net:8080/820377273745/820377273745/138727
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_Cinema_2" tvg-logo="http://logo.novilka.net/logo/138726.png" group-title="AR-OSN",AR_OSN_Cinema_2
+http://g4.power360.net:8080/820377273745/820377273745/138726
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_Cinema_1" tvg-logo="http://logo.novilka.net/logo/138725.png" group-title="AR-OSN",AR_OSN_Cinema_1
+http://g4.power360.net:8080/820377273745/820377273745/138725
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_Musalslat_2_HD" tvg-logo="http://logo.novilka.net/logo/138724.png" group-title="AR-OSN",AR_OSN_Musalslat_2_HD
+http://g4.power360.net:8080/820377273745/820377273745/138724
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_Musalslat_HD" tvg-logo="http://logo.novilka.net/logo/138723.png" group-title="AR-OSN",AR_OSN_Musalslat_HD
+http://g4.power360.net:8080/820377273745/820377273745/138723
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_Yahala_Cinema_HD" tvg-logo="http://logo.novilka.net/logo/138722.png" group-title="AR-OSN",AR_OSN_Yahala_Cinema_HD
+http://g4.power360.net:8080/820377273745/820377273745/138722
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_Yahala_Oula_HD" tvg-logo="http://logo.novilka.net/logo/138721.png" group-title="AR-OSN",AR_OSN_Yahala_Oula_HD
+http://g4.power360.net:8080/820377273745/820377273745/138721
+#EXTINF:-1 tvg-id="" tvg-name="AR_OSN_Yahala_HD" tvg-logo="http://logo.novilka.net/logo/138720.png" group-title="AR-OSN",AR_OSN_Yahala_HD
+http://g4.power360.net:8080/820377273745/820377273745/138720
+#EXTINF:-1 tvg-id="" tvg-name="AR_GOBX_MBC1_HD" tvg-logo="http://logo.novilka.net/logo/138766.png" group-title="AR-GOBX",AR_GOBX_MBC1_HD
+http://g4.power360.net:8080/820377273745/820377273745/138766
+#EXTINF:-1 tvg-id="" tvg-name="AR_GOBX_MBC2_HD" tvg-logo="http://logo.novilka.net/logo/138767.png" group-title="AR-GOBX",AR_GOBX_MBC2_HD
+http://g4.power360.net:8080/820377273745/820377273745/138767
+#EXTINF:-1 tvg-id="" tvg-name="AR_GOBX_MBC4_HD" tvg-logo="http://logo.novilka.net/logo/138769.png" group-title="AR-GOBX",AR_GOBX_MBC4_HD
+http://g4.power360.net:8080/820377273745/820377273745/138769
+#EXTINF:-1 tvg-id="" tvg-name="AR_GOBX_MBC_MAX_HD" tvg-logo="http://logo.novilka.net/logo/138770.png" group-title="AR-GOBX",AR_GOBX_MBC_MAX_HD
+http://g4.power360.net:8080/820377273745/820377273745/138770
+#EXTINF:-1 tvg-id="" tvg-name="AR_GOBX_MBC_Drama_HD" tvg-logo="http://logo.novilka.net/logo/138771.png" group-title="AR-GOBX",AR_GOBX_MBC_Drama_HD
+http://g4.power360.net:8080/820377273745/820377273745/138771
+#EXTINF:-1 tvg-id="" tvg-name="AR_GOBX_MBC_Drama+_HD" tvg-logo="http://logo.novilka.net/logo/138772.png" group-title="AR-GOBX",AR_GOBX_MBC_Drama+_HD
+http://g4.power360.net:8080/820377273745/820377273745/138772
+#EXTINF:-1 tvg-id="" tvg-name="AR_GOBX_MBC__VARIETY_HD" tvg-logo="http://logo.novilka.net/logo/138773.png" group-title="AR-GOBX",AR_GOBX_MBC__VARIETY_HD
+http://g4.power360.net:8080/820377273745/820377273745/138773
+#EXTINF:-1 tvg-id="" tvg-name="AR_GOBX_MBC_Action_HD" tvg-logo="http://logo.novilka.net/logo/138774.png" group-title="AR-GOBX",AR_GOBX_MBC_Action_HD
+http://g4.power360.net:8080/820377273745/820377273745/138774
+#EXTINF:-1 tvg-id="" tvg-name="AR_GOBX_MBC_BOLLYWOOD_HD" tvg-logo="http://logo.novilka.net/logo/138775.png" group-title="AR-GOBX",AR_GOBX_MBC_BOLLYWOOD_HD
+http://g4.power360.net:8080/820377273745/820377273745/138775
+#EXTINF:-1 tvg-id="" tvg-name="AR_GOBX_Reel_PX_Unlimited_HD" tvg-logo="http://logo.novilka.net/logo/138776.png" group-title="AR-GOBX",AR_GOBX_Reel_PX_Unlimited_HD
+http://g4.power360.net:8080/820377273745/820377273745/138776
+#EXTINF:-1 tvg-id="" tvg-name="AR_GOBX_Reel_PX_Action_HD" tvg-logo="http://logo.novilka.net/logo/138777.png" group-title="AR-GOBX",AR_GOBX_Reel_PX_Action_HD
+http://g4.power360.net:8080/820377273745/820377273745/138777
+#EXTINF:-1 tvg-id="" tvg-name="AR_GOBX_Reel_PX_Family_HD" tvg-logo="http://logo.novilka.net/logo/138778.png" group-title="AR-GOBX",AR_GOBX_Reel_PX_Family_HD
+http://g4.power360.net:8080/820377273745/820377273745/138778
+#EXTINF:-1 tvg-id="" tvg-name="AR_GOBX_Reel_PX_Cinema_HD" tvg-logo="http://logo.novilka.net/logo/138779.png" group-title="AR-GOBX",AR_GOBX_Reel_PX_Cinema_HD
+http://g4.power360.net:8080/820377273745/820377273745/138779
+#EXTINF:-1 tvg-id="" tvg-name="AR_GOBX_Reel_PX_Comedy_HD" tvg-logo="http://logo.novilka.net/logo/138780.png" group-title="AR-GOBX",AR_GOBX_Reel_PX_Comedy_HD
+http://g4.power360.net:8080/820377273745/820377273745/138780
+#EXTINF:-1 tvg-id="" tvg-name="AR_GOBX_Dizi_TV_HD" tvg-logo="http://logo.novilka.net/logo/138781.png" group-title="AR-GOBX",AR_GOBX_Dizi_TV_HD
+http://g4.power360.net:8080/820377273745/820377273745/138781
+#EXTINF:-1 tvg-id="" tvg-name="AR_GOBX_Filmbox_HD" tvg-logo="http://logo.novilka.net/logo/138782.png" group-title="AR-GOBX",AR_GOBX_Filmbox_HD
+http://g4.power360.net:8080/820377273745/820377273745/138782
+#EXTINF:-1 tvg-id="" tvg-name="AR_GOBX_Fight_Box_HD" tvg-logo="http://logo.novilka.net/logo/138784.png" group-title="AR-GOBX",AR_GOBX_Fight_Box_HD
+http://g4.power360.net:8080/820377273745/820377273745/138784
+#EXTINF:-1 tvg-id="" tvg-name="AR_GOBX_Docu_Box_HD" tvg-logo="http://logo.novilka.net/logo/138785.png" group-title="AR-GOBX",AR_GOBX_Docu_Box_HD
+http://g4.power360.net:8080/820377273745/820377273745/138785
+#EXTINF:-1 tvg-id="" tvg-name="AR_GOBX_Fashion_Box_HD" tvg-logo="http://logo.novilka.net/logo/138786.png" group-title="AR-GOBX",AR_GOBX_Fashion_Box_HD
+http://g4.power360.net:8080/820377273745/820377273745/138786
+#EXTINF:-1 tvg-id="" tvg-name="AR_GOBX_360_Tune_Box_HD" tvg-logo="http://logo.novilka.net/logo/138787.png" group-title="AR-GOBX",AR_GOBX_360_Tune_Box_HD
+http://g4.power360.net:8080/820377273745/820377273745/138787
+#EXTINF:-1 tvg-id="" tvg-name="AR_GOBX_Horse_TV_HD" tvg-logo="http://logo.novilka.net/logo/138788.png" group-title="AR-GOBX",AR_GOBX_Horse_TV_HD
+http://g4.power360.net:8080/820377273745/820377273745/138788
+#EXTINF:-1 tvg-id="" tvg-name="AR_GOBX_Fast_And_Fun_Box" tvg-logo="http://logo.novilka.net/logo/138789.png" group-title="AR-GOBX",AR_GOBX_Fast_And_Fun_Box
+http://g4.power360.net:8080/820377273745/820377273745/138789
+#EXTINF:-1 tvg-id="" tvg-name="AR_GOBX_Documentary_Bil_Arabe_HD" tvg-logo="http://logo.novilka.net/logo/138790.png" group-title="AR-GOBX",AR_GOBX_Documentary_Bil_Arabe_HD
+http://g4.power360.net:8080/820377273745/820377273745/138790
+#EXTINF:-1 tvg-id="" tvg-name="AR_GOBX_Game_Toon_HD" tvg-logo="http://logo.novilka.net/logo/138791.png" group-title="AR-GOBX",AR_GOBX_Game_Toon_HD
+http://g4.power360.net:8080/820377273745/820377273745/138791
+#EXTINF:-1 tvg-id="" tvg-name="AR_GOBX_Trace_Urban_HD" tvg-logo="http://logo.novilka.net/logo/138792.png" group-title="AR-GOBX",AR_GOBX_Trace_Urban_HD
+http://g4.power360.net:8080/820377273745/820377273745/138792
+#EXTINF:-1 tvg-id="" tvg-name="AR_GOBX_Trace_Sport_Stars_HD" tvg-logo="http://logo.novilka.net/logo/138793.png" group-title="AR-GOBX",AR_GOBX_Trace_Sport_Stars_HD
+http://g4.power360.net:8080/820377273745/820377273745/138793
+#EXTINF:-1 tvg-id="" tvg-name="AR_GOBX_ZooMoo" tvg-logo="http://logo.novilka.net/logo/138794.png" group-title="AR-GOBX",AR_GOBX_ZooMoo
+http://g4.power360.net:8080/820377273745/820377273745/138794
+#EXTINF:-1 tvg-id="" tvg-name="AR_GOBX_Motorvision_Channel_HD" tvg-logo="http://logo.novilka.net/logo/138800.png" group-title="AR-GOBX",AR_GOBX_Motorvision_Channel_HD
+http://g4.power360.net:8080/820377273745/820377273745/138800
+#EXTINF:-1 tvg-id="" tvg-name="AR_GOBX_AWE_HD" tvg-logo="http://logo.novilka.net/logo/138801.png" group-title="AR-GOBX",AR_GOBX_AWE_HD
+http://g4.power360.net:8080/820377273745/820377273745/138801
+#EXTINF:-1 tvg-id="" tvg-name="AR_GOBX_Planet_Earth_HD" tvg-logo="http://logo.novilka.net/logo/138802.png" group-title="AR-GOBX",AR_GOBX_Planet_Earth_HD
+http://g4.power360.net:8080/820377273745/820377273745/138802
+#EXTINF:-1 tvg-id="" tvg-name="AR_GOBX_Nautical_TV_HD" tvg-logo="http://logo.novilka.net/logo/138803.png" group-title="AR-GOBX",AR_GOBX_Nautical_TV_HD
+http://g4.power360.net:8080/820377273745/820377273745/138803
+#EXTINF:-1 tvg-id="" tvg-name="AR_GOBX_Fight_Network" tvg-logo="http://logo.novilka.net/logo/138804.png" group-title="AR-GOBX",AR_GOBX_Fight_Network
+http://g4.power360.net:8080/820377273745/820377273745/138804
+#EXTINF:-1 tvg-id="" tvg-name="FR_USHUAIA" tvg-logo="http://logo.novilka.net/logo/uu/ushuaia_tv.png" group-title="FR-DOCUMENTAIRE",FR_USHUAIA
+http://g4.power360.net:8080/820377273745/820377273745/251
+#EXTINF:-1 tvg-id="" tvg-name="FR_NAT_GEO" tvg-logo="http://logo.novilka.net/logo/nn/nat_geo_us.png" group-title="FR-DOCUMENTAIRE",FR_NAT_GEO
+http://g4.power360.net:8080/820377273745/820377273745/252
+#EXTINF:-1 tvg-id="" tvg-name="FR_NAT_GEO_WILD" tvg-logo="http://logo.novilka.net/logo/nn/nat_geo_wild_us.png" group-title="FR-DOCUMENTAIRE",FR_NAT_GEO_WILD
+http://g4.power360.net:8080/820377273745/820377273745/253
+#EXTINF:-1 tvg-id="" tvg-name="FR_PLANET" tvg-logo="http://logo.novilka.net/logo/pp/planet_de.png" group-title="FR-DOCUMENTAIRE",FR_PLANET
+http://g4.power360.net:8080/820377273745/820377273745/254
+#EXTINF:-1 tvg-id="PLANETEJustice.fr" tvg-name="FR_PLANETE_CI" tvg-logo="http://logo.novilka.net/logo/pp/planete_plus_crime_investigation.png" group-title="FR-DOCUMENTAIRE",FR_PLANETE_CI
+http://g4.power360.net:8080/820377273745/820377273745/255
+#EXTINF:-1 tvg-id="PLANETEnoLIMIT.fr" tvg-name="FR_PLANETE_A&E" tvg-logo="http://logo.novilka.net/logo/pp/planete_plus_action_experience.png" group-title="FR-DOCUMENTAIRE",FR_PLANETE_A&E
+http://g4.power360.net:8080/820377273745/820377273745/256
+#EXTINF:-1 tvg-id="" tvg-name="FR_SCIENCES&VIE" tvg-logo="http://logo.novilka.net/logo/ss/science_et_vie_tv_fr.png" group-title="FR-DOCUMENTAIRE",FR_SCIENCES&VIE
+http://g4.power360.net:8080/820377273745/820377273745/257
+#EXTINF:-1 tvg-id="Discovery.fr" tvg-name="FR_DISCOVERY" tvg-logo="http://logo.novilka.net/logo/dd/discovery_global_us.png" group-title="FR-DOCUMENTAIRE",FR_DISCOVERY
+http://g4.power360.net:8080/820377273745/820377273745/258
+#EXTINF:-1 tvg-id="DiscoveryScience.fr" tvg-name="FR_DISCOVERY_SCIENCE" tvg-logo="http://logo.novilka.net/logo/dd/discovery_science_global.png" group-title="FR-DOCUMENTAIRE",FR_DISCOVERY_SCIENCE
+http://g4.power360.net:8080/820377273745/820377273745/259
+#EXTINF:-1 tvg-id="" tvg-name="FR_ANIMAUX" tvg-logo="http://logo.novilka.net/logo/aa/animaux_fr.png" group-title="FR-DOCUMENTAIRE",FR_ANIMAUX
+http://g4.power360.net:8080/820377273745/820377273745/260
+#EXTINF:-1 tvg-id="" tvg-name="FR_Chasse_et_Peche" tvg-logo="http://logo.novilka.net/logo/cc/chasse_et_peche.png" group-title="FR-DOCUMENTAIRE",FR_Chasse_et_Peche
+http://g4.power360.net:8080/820377273745/820377273745/261
+#EXTINF:-1 tvg-id="" tvg-name="FR_SEASONS" tvg-logo="http://logo.novilka.net/logo/cc/canalplus_fr_seasons.png" group-title="FR-DOCUMENTAIRE",FR_SEASONS
+http://g4.power360.net:8080/820377273745/820377273745/1937
+#EXTINF:-1 tvg-id="" tvg-name="FR_RMC_Decouverte" tvg-logo="http://logo.novilka.net/logo/rr/rmc-decouverte-fr.png" group-title="FR-DOCUMENTAIRE",FR_RMC_Decouverte
+http://g4.power360.net:8080/820377273745/820377273745/4160
+#EXTINF:-1 tvg-id="" tvg-name="FR_Treck" tvg-logo="http://logo.novilka.net/logo/tt/trek_fr.png" group-title="FR-DOCUMENTAIRE",FR_Treck
+http://g4.power360.net:8080/820377273745/820377273745/4742
+#EXTINF:-1 tvg-id="DiscoveryScience.fr" tvg-name="FR_Discovery_Science_SD" tvg-logo="http://logo.novilka.net/logo/dd/discovery_science_global.png" group-title="FR-DOCUMENTAIRE",FR_Discovery_Science_SD
+http://g4.power360.net:8080/820377273745/820377273745/5394
+#EXTINF:-1 tvg-id="Discovery.fr" tvg-name="FR_Discovery_SD" tvg-logo="http://logo.novilka.net/logo/dd/discovery_global_us.png" group-title="FR-DOCUMENTAIRE",FR_Discovery_SD
+http://g4.power360.net:8080/820377273745/820377273745/5395
+#EXTINF:-1 tvg-id="" tvg-name="FR_Nat_Geo_SD" tvg-logo="http://logo.novilka.net/logo/nn/nat_geo_us.png" group-title="FR-DOCUMENTAIRE",FR_Nat_Geo_SD
+http://g4.power360.net:8080/820377273745/820377273745/5398
+#EXTINF:-1 tvg-id="" tvg-name="FR_Nat_Geo_Wild_SD" tvg-logo="http://logo.novilka.net/logo/nn/nat_geo_wild_us.png" group-title="FR-DOCUMENTAIRE",FR_Nat_Geo_Wild_SD
+http://g4.power360.net:8080/820377273745/820377273745/5399
+#EXTINF:-1 tvg-id="" tvg-name="FR_Ushuaia_SD" tvg-logo="http://logo.novilka.net/logo/uu/ushuaia_tv.png" group-title="FR-DOCUMENTAIRE",FR_Ushuaia_SD
+http://g4.power360.net:8080/820377273745/820377273745/5400
+#EXTINF:-1 tvg-id="" tvg-name="FR_TOUTE_L_HISTOIRE" tvg-logo="http://logo.novilka.net/logo/tt/toute_histoire_fr.png" group-title="FR-DOCUMENTAIRE",FR_TOUTE_L_HISTOIRE
+http://g4.power360.net:8080/820377273745/820377273745/9839
+#EXTINF:-1 tvg-id="" tvg-name="FR_HISTOIRE" tvg-logo="http://logo.novilka.net/logo/hh/history_us.png" group-title="FR-DOCUMENTAIRE",FR_HISTOIRE
+http://g4.power360.net:8080/820377273745/820377273745/9840
+#EXTINF:-1 tvg-id="" tvg-name="FR_PLANETE_SD" tvg-logo="http://logo.novilka.net/logo/pp/planet_de.png" group-title="FR-DOCUMENTAIRE",FR_PLANETE_SD
+http://g4.power360.net:8080/820377273745/820377273745/10021
+#EXTINF:-1 tvg-id="PLANETEJustice.fr" tvg-name="FR_PLANETE_CI_SD" tvg-logo="http://logo.novilka.net/logo/pp/planete_plus_crime_investigation.png" group-title="FR-DOCUMENTAIRE",FR_PLANETE_CI_SD
+http://g4.power360.net:8080/820377273745/820377273745/10022
+#EXTINF:-1 tvg-id="PLANETEnoLIMIT.fr" tvg-name="FR_PLANETE_A&E_SD" tvg-logo="http://logo.novilka.net/logo/pp/planete_plus_action_experience.png" group-title="FR-DOCUMENTAIRE",FR_PLANETE_A&E_SD
+http://g4.power360.net:8080/820377273745/820377273745/10023
+#EXTINF:-1 tvg-id="DiscoveryInvestigation.fr" tvg-name="FR_DISCOVERY_INVESTIGATION" tvg-logo="http://logo.novilka.net/logo/ii/investigation_discovery_xtra.png" group-title="FR-DOCUMENTAIRE",FR_DISCOVERY_INVESTIGATION
+http://g4.power360.net:8080/820377273745/820377273745/16971
+#EXTINF:-1 tvg-id="DiscoveryFamily.fr" tvg-name="FR_DISCOVERY_FAMILY_HD" tvg-logo="http://logo.novilka.net/logo/dd/discovery_family_us.png" group-title="FR-DOCUMENTAIRE",FR_DISCOVERY_FAMILY_HD
+http://g4.power360.net:8080/820377273745/820377273745/17654
